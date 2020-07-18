@@ -203,7 +203,6 @@ Updated the 2020 July 18
 - [x] https://gitlab.com/eloistree/2014_08_31_VanDamBaam.git
 - [x] https://gitlab.com/eloistree/2013_08_23_ChogathFanGame.git
 - [x] https://gitlab.com/eloistree/2016_11_05_BIFFF35.git
-
 - [x] https://gitlab.com/eloistree/2018_06_28_NetworkCmdThroughPlayer.git
 - [x] https://gitlab.com/eloistree/2018_06_21_DebugDraw.git
 - [x] https://gitlab.com/eloistree/2018_06_20_Module_UnityRandom.git
@@ -253,7 +252,6 @@ Updated the 2020 July 18
 - [x] https://github.com/EloiStree/2019_02_16_TrajectoryRobot.git
 - [x] https://github.com/EloiStree/2019_03_22_MacroTriggering.git
 - [x] https://github.com/EloiStree/2019_04_04_XR2RewiredSpaceshipExercise.git
-
 - [x] https://github.com/EloiStree/2019_04_04_XR2RewiredSpaceshipExercise_OculusGoAndQuest.git
 - [x] https://github.com/EloiStree/2019_04_22_HelloDeadByDaylight.git
 - [x] https://github.com/EloiStree/2019_05_03_HelloRubikCube.git
